@@ -10,7 +10,7 @@ RUN if [ "$TARGETARCH" = "arm64" ]; then \
   else \
   ARCH="x86_64"; \
   fi && \
-  curl -OL "https://github.com/neovim/neovim/releases/download/v0.12.5/nvim-linux-${ARCH}.tar.gz" && \
+  curl -OL "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-${ARCH}.tar.gz" && \
   tar -xzf "nvim-linux-${ARCH}.tar.gz" && \
   mv "nvim-linux-${ARCH}" /opt/nvim && \
   ln -s /opt/nvim/bin/nvim /usr/bin/nvim && \
